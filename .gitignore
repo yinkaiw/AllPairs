@@ -1,0 +1,5 @@
+*.npy
+*.faiss
+*.pkl
+*.npz
+__pycache__/
